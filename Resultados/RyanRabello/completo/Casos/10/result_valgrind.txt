@@ -1,0 +1,15 @@
+==2227== Memcheck, a memory error detector
+==2227== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==2227== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==2227== Command: Resultados/RyanRabello/completo/prog Resultados/RyanRabello/completo/Casos/10
+==2227== Parent PID: 2226
+==2227== 
+==2227== 
+==2227== HEAP SUMMARY:
+==2227==     in use at exit: 0 bytes in 0 blocks
+==2227==   total heap usage: 47 allocs, 47 frees, 10,148 bytes allocated
+==2227== 
+==2227== All heap blocks were freed -- no leaks are possible
+==2227== 
+==2227== For lists of detected and suppressed errors, rerun with: -s
+==2227== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
